@@ -4,9 +4,9 @@ Installing Moksha under [Arch Linux](https://www.archlinux.org/) is potentially 
 To install Moksha's dependencies run:
 
 ```sh
-sudo pacman -S efl elementary evas_generic_loaders doxygen libjpeg-turbo / xcb-util-keysyms
-wget -c https://download.enlightenment.org/releases/e_dbus-1.7.10.tar.bz2
-tar -xvf e_dbus-1.7.10.tar.bz2
+alias inst=`sudo pacman -S`
+inst efl elementary evas_generic_loaders doxygen libjpeg-turbo xcb-util-keysyms
+wget -cqO- https://download.enlightenment.org/releases/e_dbus-1.7.10.tar.bz2 | tar -xv
 cd e_dbus-1.7.10
 ./autogen.sh --prefix=/usr && make && sudo make install
 ```
